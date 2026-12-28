@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #f5f6fb; color: #1e1b3a; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 6%; background: #312e81; position: sticky; top: 0; }
+nav a { color: white; text-decoration: none; margin-right: 20px; }
+nav .logo { font-size: 22px; font-weight: 700; }
+#count { background: #fbbf24; color: #1e1b3a; border-radius: 10px; padding: 1px 8px; }
+main { max-width: 1100px; margin: auto; padding: 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 24px; }
+.card { background: white; border: 1px solid #e3e4f0; border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+.grid .card { margin: 0; }
+.card img { width: 100%; border-radius: 8px; }
+.card a { color: #1e1b3a; font-weight: 600; text-decoration: none; }
+#detail { max-width: 480px; }
+button { background: #4338ca; color: white; border: 0; border-radius: 8px; padding: 10px 16px; margin-right: 8px; cursor: pointer; }
+button:hover { background: #312e81; }
+button:disabled { background: #999; cursor: not-allowed; }
+input, textarea { width: 100%; max-width: 400px; padding: 10px; border: 1px solid #c7c9dd; border-radius: 8px; font: inherit; }
+.toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: #166534; color: white; padding: 12px 24px; border-radius: 8px; z-index: 10; }
+.card img { height: 200px; object-fit: cover; }
