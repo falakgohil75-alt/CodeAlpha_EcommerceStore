@@ -8,7 +8,8 @@ document.body.insertAdjacentHTML('afterbegin', `
       <a href="login.html" id="authLink">Login</a>
     </div>
   </nav>`);
-  function showToast(message) {
+
+function showToast(message) {
   document.querySelector('.toast')?.remove();
   const toast = document.createElement('div');
   toast.className = 'toast';
